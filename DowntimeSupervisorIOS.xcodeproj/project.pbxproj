@@ -1,0 +1,979 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03FEA2791885C0391E8E57A3 /* EquipmentRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE60383247864CD5B031E032 /* EquipmentRepositoryProtocol.swift */; };
+		089B23D808BE004E9D0A1FAA /* DowntimeSupervisorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C02F39341CCB4205FDCF45B1 /* DowntimeSupervisorApp.swift */; };
+		08D089D160C030CB337B8225 /* LocalWorkOrderRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F331B8EA5C68D55A3F18948B /* LocalWorkOrderRepository.swift */; };
+		103CDA78423F1F44DE9C7F3A /* UserRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1374C1FB2FB28F114321E9D /* UserRole.swift */; };
+		113EFF7560919B6E36AEF497 /* AuthRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7396D81783C930FB0D4749AB /* AuthRepositoryProtocol.swift */; };
+		15775E2637709FF32546E314 /* WorkOrderDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24B74616ACC04345E07590CE /* WorkOrderDetailView.swift */; };
+		1D412275D7DBA9AC46343FF6 /* WorkOrderEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 193C50D3AC931C9932BDD3B1 /* WorkOrderEntity.swift */; };
+		1FE24EF619F8FC1A1DCDB181 /* WorkOrderRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13E3E12350D0E842044B92C8 /* WorkOrderRepositoryProtocol.swift */; };
+		24058EC97C10FCA5E8D703C8 /* SparePartRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7AA0618892DEAFA4FF7F56C /* SparePartRepositoryProtocol.swift */; };
+		24ABB12BE8D096AE3E824A27 /* WorkOrderMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CCCC5AA5514EB1003C48CDB /* WorkOrderMapper.swift */; };
+		2546FC4EC1AD65D53EC6D96E /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81E91EFB31A074AC6317F41F /* DashboardViewModel.swift */; };
+		2A3B6595003B57990962FA65 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5A3EBAD93FA23D027468D2 /* Date+Extensions.swift */; };
+		2D3CA3323360B39985AA750D /* Employee.swift in Sources */ = {isa = PBXBuildFile; fileRef = A597D30A08B84294F2D8D63F /* Employee.swift */; };
+		33A0D09C447C76BB72C2C82A /* EmployeeEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907AC0281BA5140EC655C9B0 /* EmployeeEntity.swift */; };
+		386391D89237AAE6F2C5F287 /* WorkOrderStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E01021C2CF624DEEFDE279C /* WorkOrderStatus.swift */; };
+		3A29F4EB12071F2D8025A62D /* CreateWorkOrderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EA79E640E05A7DB72C95617 /* CreateWorkOrderView.swift */; };
+		3F33AB90F66ED679151C85D1 /* IssueSparePartUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A6668FE324E8178B2B3600C /* IssueSparePartUseCase.swift */; };
+		41F1ACB6A9F356CCFE14043B /* BusinessLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01110050D77B0EA41DC9E0B6 /* BusinessLogicTests.swift */; };
+		4361DD71BF670CF5DA541FE1 /* EquipmentMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6A2F454EBE4874F960FBA6 /* EquipmentMapper.swift */; };
+		46CEDDDA6938C468C23B8FC8 /* WorkOrdersViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7471DB5E62FC456727E34B69 /* WorkOrdersViewModel.swift */; };
+		48DF67634CE15C9A419C7F36 /* WarehouseRequestsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FC95E02B0A35D85B83593A0 /* WarehouseRequestsView.swift */; };
+		550C787D651B6CAC3968BFFB /* Timesheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60F88D072A39D1E887DEFB3 /* Timesheet.swift */; };
+		55DE2C2A4EEE58A9173E1C84 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC2ABF9DB6647B8FB4FD2AE6 /* AnalyticsView.swift */; };
+		57321B003CE25A82227D566A /* EquipmentListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC6A24F10B5232ABDFC0A3E5 /* EquipmentListViewModel.swift */; };
+		57CC7EB2B040D5E15579DC7A /* SparePartMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4030E9727C70D6C01FDB545 /* SparePartMapper.swift */; };
+		587464AE4E937CC5C53AB8E2 /* CalculateAnalyticsUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4C42720F33545FEDB9DFAD1 /* CalculateAnalyticsUseCase.swift */; };
+		5CBAB27DE9FC381E41C7B596 /* WorkOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50E4C4D952114CFF762F2FE /* WorkOrder.swift */; };
+		60C85860FD63E5A31022FDE9 /* WorkOrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B9587A3E7BE21ECFF4E1961 /* WorkOrdersView.swift */; };
+		60D6B23FC22C59370F11EDB1 /* SparePartEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4359DD007AD18F1AD32F2E74 /* SparePartEntity.swift */; };
+		631FEAAB4BF97BF43665DF0D /* LocalAuthRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE99B9BF9C1FD7F966B5674A /* LocalAuthRepository.swift */; };
+		64DCB8318DC271E21B0026CA /* CheckMaintenanceTriggersUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAD10BF0F9CB3383F21BC86E /* CheckMaintenanceTriggersUseCase.swift */; };
+		65502C0A76816757C0EC410E /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D48F2A77047DD2213466E735 /* SeedData.swift */; };
+		67FB7D441E732C5B25399F0B /* EquipmentListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE94C42F03D48D679ED5FEAC /* EquipmentListView.swift */; };
+		6A2B035336C18AB5A0AAD7C9 /* RequestSparePartUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02D4403A85CF05307EC164C4 /* RequestSparePartUseCase.swift */; };
+		6FE3EA43B44731EB15B8DF1D /* MechanicWorkOrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57CD6FC12134C317EC04C255 /* MechanicWorkOrdersView.swift */; };
+		7BC86A98D06207327E746AE5 /* SparePartRequestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C88AAF2B9142E960A643DF /* SparePartRequestView.swift */; };
+		81AB17C3AE3834C29F47E5B4 /* AnalyticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7F9ACDCE1EA8F35154A41F4 /* AnalyticsViewModel.swift */; };
+		8B420E3A93697C418F0FA3A8 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746EE608E12B05CFBF7E55EB /* ProfileView.swift */; };
+		8B72ACC6D2BC113FE12BED34 /* InventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 690A2BCE8124E7DBD83B959C /* InventoryView.swift */; };
+		8D74136E2D0CBEAF8C5DC3BC /* SparePart.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFFC3F00BA8E983575ABFE96 /* SparePart.swift */; };
+		951E3319BE9E58EFC1996590 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5893FB88C36FF91042F2249 /* LoginView.swift */; };
+		991473EB5BC80DF21E0FA782 /* InventoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 960C42CBAB64FB0C0CED9092 /* InventoryViewModel.swift */; };
+		9F020B202EE7029DF533A798 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED76085F14A8E884CA8E1A57 /* DashboardView.swift */; };
+		BD99C34EE06ED4FFC9249105 /* DSSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A76AC8EE8BBB86C1703056E /* DSSpacing.swift */; };
+		C348B0B624772CDF4960514C /* WarehouseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8FC8160B2F708E07876458C /* WarehouseViewModel.swift */; };
+		C800AF144D311EDE61EE2E5E /* DSColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76865BE892C88361CD6C77BE /* DSColors.swift */; };
+		C9D01FFEFDB8B37901301B03 /* EquipmentDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D967A16150D89EE7844F8CF /* EquipmentDetailViewModel.swift */; };
+		C9F770A7CD3521BE582BCF43 /* EquipmentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0149052BF92359D6EDF201B /* EquipmentDetailView.swift */; };
+		CC708377F732FC4020D903E0 /* Equipment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D5C1C5AD5620A9F6567DBD1 /* Equipment.swift */; };
+		CF4FDE08ECB54AE289373717 /* MechanicViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A23853B10178456EE10039B2 /* MechanicViewModel.swift */; };
+		D5D134D8C60F162F69783768 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5617D37D7EC7B484C50813AA /* ProfileViewModel.swift */; };
+		D8331647C08AF426A7D61D82 /* LocalEquipmentRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A055327BAF5EFED7A86819D /* LocalEquipmentRepository.swift */; };
+		D83E17B83978690C581B7F30 /* LocalSparePartRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D4FFA9A4E3DC477C978F107 /* LocalSparePartRepository.swift */; };
+		DA77FF13219EAF3179D1E910 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66D5BF5F493CA2EA07A9F5AC /* LoginViewModel.swift */; };
+		DC99358E37D561F9339F4183 /* EquipmentEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CEA2DF0F28F29B2298196D9 /* EquipmentEntity.swift */; };
+		E49C850AC768ECDDDCFA2AA6 /* DSComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D92A3EB4B51BB46B733FFB4 /* DSComponents.swift */; };
+		E5E433C213FE5755473FAA4C /* OpenWorkOrderUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 248964E14E8D3C760622AF6C /* OpenWorkOrderUseCase.swift */; };
+		ED03DE908E745A6C3E575FAC /* EmployeeMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D177DFD7F63FC627B223C6 /* EmployeeMapper.swift */; };
+		F2DD806841393123DF77A7F4 /* DSTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = C46707FCCD390CE8318F9956 /* DSTypography.swift */; };
+		F3E1A1FB680DDB54BF2B1719 /* CreateWorkOrderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F47973C802EC4FA3CB701B59 /* CreateWorkOrderViewModel.swift */; };
+		F4BBEDF149AEFD481B2AFBA0 /* SparePartStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4B333799823240E3CC24DE1 /* SparePartStatus.swift */; };
+		F6EE6DE273301CBBC753A4C6 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A66451940E0C7059F639CD3 /* AppEnvironment.swift */; };
+		FC565F6ADA7C38CF6F3F1EBF /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2187BB7461F634967B8165DD /* AppRouter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		425A1E769D626A1291F5C2E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 97D0F43E540DE08AC5C7E511 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C288548BF816F89D9C2DFA60;
+			remoteInfo = DowntimeSupervisorIOS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01110050D77B0EA41DC9E0B6 /* BusinessLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessLogicTests.swift; sourceTree = "<group>"; };
+		02D4403A85CF05307EC164C4 /* RequestSparePartUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestSparePartUseCase.swift; sourceTree = "<group>"; };
+		0387328CD9DFC41163317FB0 /* DowntimeSupervisorIOSTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DowntimeSupervisorIOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0EA79E640E05A7DB72C95617 /* CreateWorkOrderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateWorkOrderView.swift; sourceTree = "<group>"; };
+		13E3E12350D0E842044B92C8 /* WorkOrderRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkOrderRepositoryProtocol.swift; sourceTree = "<group>"; };
+		193C50D3AC931C9932BDD3B1 /* WorkOrderEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkOrderEntity.swift; sourceTree = "<group>"; };
+		1A76AC8EE8BBB86C1703056E /* DSSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSSpacing.swift; sourceTree = "<group>"; };
+		1C6A2F454EBE4874F960FBA6 /* EquipmentMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentMapper.swift; sourceTree = "<group>"; };
+		1D92A3EB4B51BB46B733FFB4 /* DSComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSComponents.swift; sourceTree = "<group>"; };
+		1D967A16150D89EE7844F8CF /* EquipmentDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentDetailViewModel.swift; sourceTree = "<group>"; };
+		2187BB7461F634967B8165DD /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		248964E14E8D3C760622AF6C /* OpenWorkOrderUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWorkOrderUseCase.swift; sourceTree = "<group>"; };
+		24B74616ACC04345E07590CE /* WorkOrderDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkOrderDetailView.swift; sourceTree = "<group>"; };
+		29EB39DCC4C68E52D0EA4EC7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2A66451940E0C7059F639CD3 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		2B9587A3E7BE21ECFF4E1961 /* WorkOrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkOrdersView.swift; sourceTree = "<group>"; };
+		2D4FFA9A4E3DC477C978F107 /* LocalSparePartRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSparePartRepository.swift; sourceTree = "<group>"; };
+		4359DD007AD18F1AD32F2E74 /* SparePartEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SparePartEntity.swift; sourceTree = "<group>"; };
+		4A055327BAF5EFED7A86819D /* LocalEquipmentRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalEquipmentRepository.swift; sourceTree = "<group>"; };
+		5617D37D7EC7B484C50813AA /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		57CD6FC12134C317EC04C255 /* MechanicWorkOrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MechanicWorkOrdersView.swift; sourceTree = "<group>"; };
+		66D5BF5F493CA2EA07A9F5AC /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		690A2BCE8124E7DBD83B959C /* InventoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryView.swift; sourceTree = "<group>"; };
+		6A6668FE324E8178B2B3600C /* IssueSparePartUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IssueSparePartUseCase.swift; sourceTree = "<group>"; };
+		7396D81783C930FB0D4749AB /* AuthRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRepositoryProtocol.swift; sourceTree = "<group>"; };
+		73D177DFD7F63FC627B223C6 /* EmployeeMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmployeeMapper.swift; sourceTree = "<group>"; };
+		746EE608E12B05CFBF7E55EB /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		7471DB5E62FC456727E34B69 /* WorkOrdersViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkOrdersViewModel.swift; sourceTree = "<group>"; };
+		76865BE892C88361CD6C77BE /* DSColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSColors.swift; sourceTree = "<group>"; };
+		7FC95E02B0A35D85B83593A0 /* WarehouseRequestsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarehouseRequestsView.swift; sourceTree = "<group>"; };
+		81E91EFB31A074AC6317F41F /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		8CEA2DF0F28F29B2298196D9 /* EquipmentEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentEntity.swift; sourceTree = "<group>"; };
+		8D5C1C5AD5620A9F6567DBD1 /* Equipment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Equipment.swift; sourceTree = "<group>"; };
+		8E01021C2CF624DEEFDE279C /* WorkOrderStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkOrderStatus.swift; sourceTree = "<group>"; };
+		907AC0281BA5140EC655C9B0 /* EmployeeEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmployeeEntity.swift; sourceTree = "<group>"; };
+		960C42CBAB64FB0C0CED9092 /* InventoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryViewModel.swift; sourceTree = "<group>"; };
+		9CCCC5AA5514EB1003C48CDB /* WorkOrderMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkOrderMapper.swift; sourceTree = "<group>"; };
+		A0149052BF92359D6EDF201B /* EquipmentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentDetailView.swift; sourceTree = "<group>"; };
+		A1374C1FB2FB28F114321E9D /* UserRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRole.swift; sourceTree = "<group>"; };
+		A23853B10178456EE10039B2 /* MechanicViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MechanicViewModel.swift; sourceTree = "<group>"; };
+		A50E4C4D952114CFF762F2FE /* WorkOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkOrder.swift; sourceTree = "<group>"; };
+		A597D30A08B84294F2D8D63F /* Employee.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Employee.swift; sourceTree = "<group>"; };
+		AE99B9BF9C1FD7F966B5674A /* LocalAuthRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAuthRepository.swift; sourceTree = "<group>"; };
+		AFFC3F00BA8E983575ABFE96 /* SparePart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SparePart.swift; sourceTree = "<group>"; };
+		B5893FB88C36FF91042F2249 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B7C88AAF2B9142E960A643DF /* SparePartRequestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SparePartRequestView.swift; sourceTree = "<group>"; };
+		B99FB435D49C4E98CAEEA21F /* DowntimeSupervisorIOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DowntimeSupervisorIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C02F39341CCB4205FDCF45B1 /* DowntimeSupervisorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DowntimeSupervisorApp.swift; sourceTree = "<group>"; };
+		C46707FCCD390CE8318F9956 /* DSTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSTypography.swift; sourceTree = "<group>"; };
+		C7F9ACDCE1EA8F35154A41F4 /* AnalyticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsViewModel.swift; sourceTree = "<group>"; };
+		CAD10BF0F9CB3383F21BC86E /* CheckMaintenanceTriggersUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckMaintenanceTriggersUseCase.swift; sourceTree = "<group>"; };
+		D48F2A77047DD2213466E735 /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+		D4C42720F33545FEDB9DFAD1 /* CalculateAnalyticsUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculateAnalyticsUseCase.swift; sourceTree = "<group>"; };
+		DC2ABF9DB6647B8FB4FD2AE6 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
+		DE5A3EBAD93FA23D027468D2 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		E4030E9727C70D6C01FDB545 /* SparePartMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SparePartMapper.swift; sourceTree = "<group>"; };
+		E4B333799823240E3CC24DE1 /* SparePartStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SparePartStatus.swift; sourceTree = "<group>"; };
+		E8FC8160B2F708E07876458C /* WarehouseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarehouseViewModel.swift; sourceTree = "<group>"; };
+		EC6A24F10B5232ABDFC0A3E5 /* EquipmentListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentListViewModel.swift; sourceTree = "<group>"; };
+		ED76085F14A8E884CA8E1A57 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		EE60383247864CD5B031E032 /* EquipmentRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentRepositoryProtocol.swift; sourceTree = "<group>"; };
+		F331B8EA5C68D55A3F18948B /* LocalWorkOrderRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalWorkOrderRepository.swift; sourceTree = "<group>"; };
+		F47973C802EC4FA3CB701B59 /* CreateWorkOrderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateWorkOrderViewModel.swift; sourceTree = "<group>"; };
+		F60F88D072A39D1E887DEFB3 /* Timesheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timesheet.swift; sourceTree = "<group>"; };
+		F7AA0618892DEAFA4FF7F56C /* SparePartRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SparePartRepositoryProtocol.swift; sourceTree = "<group>"; };
+		FE94C42F03D48D679ED5FEAC /* EquipmentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		04BDFC59CB2A9CEAFAF59E53 /* Inventory */ = {
+			isa = PBXGroup;
+			children = (
+				E248D9E53AE34C7AAFC8AC27 /* ViewModels */,
+				95A477373A8B7FB235156B37 /* Views */,
+			);
+			path = Inventory;
+			sourceTree = "<group>";
+		};
+		1D578C8070B6AACE6DDFEBBA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				746EE608E12B05CFBF7E55EB /* ProfileView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1E7F5DCD7BBFD6DAAD6871D8 /* Mechanic */ = {
+			isa = PBXGroup;
+			children = (
+				6FCE923703DDE503104AAD16 /* ViewModels */,
+				D477829FB6B315AA291B1F53 /* Views */,
+			);
+			path = Mechanic;
+			sourceTree = "<group>";
+		};
+		25CC98A9E86F68452B2C82C6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B5893FB88C36FF91042F2249 /* LoginView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		326D9F23DC0C492560941C43 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				AE99B9BF9C1FD7F966B5674A /* LocalAuthRepository.swift */,
+				4A055327BAF5EFED7A86819D /* LocalEquipmentRepository.swift */,
+				2D4FFA9A4E3DC477C978F107 /* LocalSparePartRepository.swift */,
+				F331B8EA5C68D55A3F18948B /* LocalWorkOrderRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		46CDF18D8CA5AFB3B1C7B3C0 /* Mappers */ = {
+			isa = PBXGroup;
+			children = (
+				73D177DFD7F63FC627B223C6 /* EmployeeMapper.swift */,
+				1C6A2F454EBE4874F960FBA6 /* EquipmentMapper.swift */,
+				E4030E9727C70D6C01FDB545 /* SparePartMapper.swift */,
+				9CCCC5AA5514EB1003C48CDB /* WorkOrderMapper.swift */,
+			);
+			path = Mappers;
+			sourceTree = "<group>";
+		};
+		4FA3F7D9C7EEB5B1E24E6BC7 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F47973C802EC4FA3CB701B59 /* CreateWorkOrderViewModel.swift */,
+				7471DB5E62FC456727E34B69 /* WorkOrdersViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		51DC7B21EF444BFBF014C91E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				81E91EFB31A074AC6317F41F /* DashboardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		5A6122A7887EE1C322B994A8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0EA79E640E05A7DB72C95617 /* CreateWorkOrderView.swift */,
+				24B74616ACC04345E07590CE /* WorkOrderDetailView.swift */,
+				2B9587A3E7BE21ECFF4E1961 /* WorkOrdersView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5C723328ADE22D42425698FD /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				D4C42720F33545FEDB9DFAD1 /* CalculateAnalyticsUseCase.swift */,
+				CAD10BF0F9CB3383F21BC86E /* CheckMaintenanceTriggersUseCase.swift */,
+				6A6668FE324E8178B2B3600C /* IssueSparePartUseCase.swift */,
+				248964E14E8D3C760622AF6C /* OpenWorkOrderUseCase.swift */,
+				02D4403A85CF05307EC164C4 /* RequestSparePartUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		5E3A8AE71BD328D8ECEC9C67 = {
+			isa = PBXGroup;
+			children = (
+				908AC8460406D2528B824CB7 /* DowntimeSupervisorIOS */,
+				A06168373654B71D2BDEC5F4 /* DowntimeSupervisorIOSTests */,
+				9D3CF3F9018B18F8C55792AA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6DC58E446FAAC0B4FC47A2E4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A597D30A08B84294F2D8D63F /* Employee.swift */,
+				8D5C1C5AD5620A9F6567DBD1 /* Equipment.swift */,
+				AFFC3F00BA8E983575ABFE96 /* SparePart.swift */,
+				F60F88D072A39D1E887DEFB3 /* Timesheet.swift */,
+				A50E4C4D952114CFF762F2FE /* WorkOrder.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6FCE923703DDE503104AAD16 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A23853B10178456EE10039B2 /* MechanicViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7F688B198FBE4F7D3279808D /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				7396D81783C930FB0D4749AB /* AuthRepositoryProtocol.swift */,
+				EE60383247864CD5B031E032 /* EquipmentRepositoryProtocol.swift */,
+				F7AA0618892DEAFA4FF7F56C /* SparePartRepositoryProtocol.swift */,
+				13E3E12350D0E842044B92C8 /* WorkOrderRepositoryProtocol.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		861044FA56B310DDD0DAB443 /* Warehouse */ = {
+			isa = PBXGroup;
+			children = (
+				9BF967D27F85DBCF04AE33D6 /* ViewModels */,
+				EB6E9150FCE4E2B231D612DE /* Views */,
+			);
+			path = Warehouse;
+			sourceTree = "<group>";
+		};
+		866A064593560A1EF7927652 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2A66451940E0C7059F639CD3 /* AppEnvironment.swift */,
+				2187BB7461F634967B8165DD /* AppRouter.swift */,
+				C02F39341CCB4205FDCF45B1 /* DowntimeSupervisorApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		88152B08F616EF5500638691 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C7F9ACDCE1EA8F35154A41F4 /* AnalyticsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		8EA3A32284BF39A0FF23D22A /* Enums */ = {
+			isa = PBXGroup;
+			children = (
+				E4B333799823240E3CC24DE1 /* SparePartStatus.swift */,
+				A1374C1FB2FB28F114321E9D /* UserRole.swift */,
+				8E01021C2CF624DEEFDE279C /* WorkOrderStatus.swift */,
+			);
+			path = Enums;
+			sourceTree = "<group>";
+		};
+		8FECE330748C4854FA754304 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A0149052BF92359D6EDF201B /* EquipmentDetailView.swift */,
+				FE94C42F03D48D679ED5FEAC /* EquipmentListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		908AC8460406D2528B824CB7 /* DowntimeSupervisorIOS */ = {
+			isa = PBXGroup;
+			children = (
+				29EB39DCC4C68E52D0EA4EC7 /* Info.plist */,
+				866A064593560A1EF7927652 /* App */,
+				C3984CB7B920D905EACC6282 /* Core */,
+				ECCE05B530A9C3F61DC89D88 /* Data */,
+				C75E29BD03AEAC2665949B11 /* Domain */,
+				98C5E28B133F05B5098CB1DD /* Features */,
+			);
+			path = DowntimeSupervisorIOS;
+			sourceTree = "<group>";
+		};
+		9462992EDC7872862F4D1FFB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DC2ABF9DB6647B8FB4FD2AE6 /* AnalyticsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		95A477373A8B7FB235156B37 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				690A2BCE8124E7DBD83B959C /* InventoryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		96FA797B21C29D89B24D7C9C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				66D5BF5F493CA2EA07A9F5AC /* LoginViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		98C5E28B133F05B5098CB1DD /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				F99CD0B851EFC158C257E041 /* Analytics */,
+				B6BE629DE3F5CCDB0EC1E053 /* Auth */,
+				AC0C3E53849EC1DF0356D8AA /* Dashboard */,
+				CB2FA7911C6F408A3C720CDC /* Equipment */,
+				04BDFC59CB2A9CEAFAF59E53 /* Inventory */,
+				1E7F5DCD7BBFD6DAAD6871D8 /* Mechanic */,
+				CC7CD647D2C3F7BEAC51D814 /* Profile */,
+				861044FA56B310DDD0DAB443 /* Warehouse */,
+				E489E3617449E4740DEA986B /* WorkOrders */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		9BF967D27F85DBCF04AE33D6 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				E8FC8160B2F708E07876458C /* WarehouseViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9C750F952A452D910FAD1D6C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1D967A16150D89EE7844F8CF /* EquipmentDetailViewModel.swift */,
+				EC6A24F10B5232ABDFC0A3E5 /* EquipmentListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9D17365F2C95A0515C5043C3 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				DE5A3EBAD93FA23D027468D2 /* Date+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		9D3CF3F9018B18F8C55792AA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B99FB435D49C4E98CAEEA21F /* DowntimeSupervisorIOS.app */,
+				0387328CD9DFC41163317FB0 /* DowntimeSupervisorIOSTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A06168373654B71D2BDEC5F4 /* DowntimeSupervisorIOSTests */ = {
+			isa = PBXGroup;
+			children = (
+				01110050D77B0EA41DC9E0B6 /* BusinessLogicTests.swift */,
+			);
+			path = DowntimeSupervisorIOSTests;
+			sourceTree = "<group>";
+		};
+		AB0FCF29784B9C2C021CCDD1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				ED76085F14A8E884CA8E1A57 /* DashboardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AC0C3E53849EC1DF0356D8AA /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				51DC7B21EF444BFBF014C91E /* ViewModels */,
+				AB0FCF29784B9C2C021CCDD1 /* Views */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		B5C7CDA5459D18BC74D74F2E /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				907AC0281BA5140EC655C9B0 /* EmployeeEntity.swift */,
+				8CEA2DF0F28F29B2298196D9 /* EquipmentEntity.swift */,
+				4359DD007AD18F1AD32F2E74 /* SparePartEntity.swift */,
+				193C50D3AC931C9932BDD3B1 /* WorkOrderEntity.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		B6BE629DE3F5CCDB0EC1E053 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				96FA797B21C29D89B24D7C9C /* ViewModels */,
+				25CC98A9E86F68452B2C82C6 /* Views */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		C3984CB7B920D905EACC6282 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D7CC4F4D9BA15723C988124D /* DesignSystem */,
+				9D17365F2C95A0515C5043C3 /* Extensions */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C75E29BD03AEAC2665949B11 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				8EA3A32284BF39A0FF23D22A /* Enums */,
+				6DC58E446FAAC0B4FC47A2E4 /* Models */,
+				7F688B198FBE4F7D3279808D /* Repositories */,
+				5C723328ADE22D42425698FD /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		CA329C684CE430ABEEF5D9DB /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				5617D37D7EC7B484C50813AA /* ProfileViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		CB2FA7911C6F408A3C720CDC /* Equipment */ = {
+			isa = PBXGroup;
+			children = (
+				9C750F952A452D910FAD1D6C /* ViewModels */,
+				8FECE330748C4854FA754304 /* Views */,
+			);
+			path = Equipment;
+			sourceTree = "<group>";
+		};
+		CC42BBC54CFB015E04B818A0 /* Seed */ = {
+			isa = PBXGroup;
+			children = (
+				D48F2A77047DD2213466E735 /* SeedData.swift */,
+			);
+			path = Seed;
+			sourceTree = "<group>";
+		};
+		CC7CD647D2C3F7BEAC51D814 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				CA329C684CE430ABEEF5D9DB /* ViewModels */,
+				1D578C8070B6AACE6DDFEBBA /* Views */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		CF4475B0FC6D8EECD7E03F68 /* Local */ = {
+			isa = PBXGroup;
+			children = (
+				B5C7CDA5459D18BC74D74F2E /* Entities */,
+				46CDF18D8CA5AFB3B1C7B3C0 /* Mappers */,
+				CC42BBC54CFB015E04B818A0 /* Seed */,
+			);
+			path = Local;
+			sourceTree = "<group>";
+		};
+		D477829FB6B315AA291B1F53 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				57CD6FC12134C317EC04C255 /* MechanicWorkOrdersView.swift */,
+				B7C88AAF2B9142E960A643DF /* SparePartRequestView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D7CC4F4D9BA15723C988124D /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				76865BE892C88361CD6C77BE /* DSColors.swift */,
+				1D92A3EB4B51BB46B733FFB4 /* DSComponents.swift */,
+				1A76AC8EE8BBB86C1703056E /* DSSpacing.swift */,
+				C46707FCCD390CE8318F9956 /* DSTypography.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		E248D9E53AE34C7AAFC8AC27 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				960C42CBAB64FB0C0CED9092 /* InventoryViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		E489E3617449E4740DEA986B /* WorkOrders */ = {
+			isa = PBXGroup;
+			children = (
+				4FA3F7D9C7EEB5B1E24E6BC7 /* ViewModels */,
+				5A6122A7887EE1C322B994A8 /* Views */,
+			);
+			path = WorkOrders;
+			sourceTree = "<group>";
+		};
+		EB6E9150FCE4E2B231D612DE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7FC95E02B0A35D85B83593A0 /* WarehouseRequestsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		ECCE05B530A9C3F61DC89D88 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				CF4475B0FC6D8EECD7E03F68 /* Local */,
+				326D9F23DC0C492560941C43 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		F99CD0B851EFC158C257E041 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				88152B08F616EF5500638691 /* ViewModels */,
+				9462992EDC7872862F4D1FFB /* Views */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		43BF86B54E3196FCB5227C3D /* DowntimeSupervisorIOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D00D881A0062755719550F0C /* Build configuration list for PBXNativeTarget "DowntimeSupervisorIOSTests" */;
+			buildPhases = (
+				8459C5FC25CA5376236B659B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B9446C8405814F9470FC8E31 /* PBXTargetDependency */,
+			);
+			name = DowntimeSupervisorIOSTests;
+			packageProductDependencies = (
+			);
+			productName = DowntimeSupervisorIOSTests;
+			productReference = 0387328CD9DFC41163317FB0 /* DowntimeSupervisorIOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C288548BF816F89D9C2DFA60 /* DowntimeSupervisorIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 891D375224AD8513B239A090 /* Build configuration list for PBXNativeTarget "DowntimeSupervisorIOS" */;
+			buildPhases = (
+				D116B9E637B80AE2565B8494 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DowntimeSupervisorIOS;
+			packageProductDependencies = (
+			);
+			productName = DowntimeSupervisorIOS;
+			productReference = B99FB435D49C4E98CAEEA21F /* DowntimeSupervisorIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		97D0F43E540DE08AC5C7E511 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = AB140053585D40327AAD95AA /* Build configuration list for PBXProject "DowntimeSupervisorIOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5E3A8AE71BD328D8ECEC9C67;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9D3CF3F9018B18F8C55792AA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C288548BF816F89D9C2DFA60 /* DowntimeSupervisorIOS */,
+				43BF86B54E3196FCB5227C3D /* DowntimeSupervisorIOSTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8459C5FC25CA5376236B659B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41F1ACB6A9F356CCFE14043B /* BusinessLogicTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D116B9E637B80AE2565B8494 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55DE2C2A4EEE58A9173E1C84 /* AnalyticsView.swift in Sources */,
+				81AB17C3AE3834C29F47E5B4 /* AnalyticsViewModel.swift in Sources */,
+				F6EE6DE273301CBBC753A4C6 /* AppEnvironment.swift in Sources */,
+				FC565F6ADA7C38CF6F3F1EBF /* AppRouter.swift in Sources */,
+				113EFF7560919B6E36AEF497 /* AuthRepositoryProtocol.swift in Sources */,
+				587464AE4E937CC5C53AB8E2 /* CalculateAnalyticsUseCase.swift in Sources */,
+				64DCB8318DC271E21B0026CA /* CheckMaintenanceTriggersUseCase.swift in Sources */,
+				3A29F4EB12071F2D8025A62D /* CreateWorkOrderView.swift in Sources */,
+				F3E1A1FB680DDB54BF2B1719 /* CreateWorkOrderViewModel.swift in Sources */,
+				C800AF144D311EDE61EE2E5E /* DSColors.swift in Sources */,
+				E49C850AC768ECDDDCFA2AA6 /* DSComponents.swift in Sources */,
+				BD99C34EE06ED4FFC9249105 /* DSSpacing.swift in Sources */,
+				F2DD806841393123DF77A7F4 /* DSTypography.swift in Sources */,
+				9F020B202EE7029DF533A798 /* DashboardView.swift in Sources */,
+				2546FC4EC1AD65D53EC6D96E /* DashboardViewModel.swift in Sources */,
+				2A3B6595003B57990962FA65 /* Date+Extensions.swift in Sources */,
+				089B23D808BE004E9D0A1FAA /* DowntimeSupervisorApp.swift in Sources */,
+				2D3CA3323360B39985AA750D /* Employee.swift in Sources */,
+				33A0D09C447C76BB72C2C82A /* EmployeeEntity.swift in Sources */,
+				ED03DE908E745A6C3E575FAC /* EmployeeMapper.swift in Sources */,
+				CC708377F732FC4020D903E0 /* Equipment.swift in Sources */,
+				C9F770A7CD3521BE582BCF43 /* EquipmentDetailView.swift in Sources */,
+				C9D01FFEFDB8B37901301B03 /* EquipmentDetailViewModel.swift in Sources */,
+				DC99358E37D561F9339F4183 /* EquipmentEntity.swift in Sources */,
+				67FB7D441E732C5B25399F0B /* EquipmentListView.swift in Sources */,
+				57321B003CE25A82227D566A /* EquipmentListViewModel.swift in Sources */,
+				4361DD71BF670CF5DA541FE1 /* EquipmentMapper.swift in Sources */,
+				03FEA2791885C0391E8E57A3 /* EquipmentRepositoryProtocol.swift in Sources */,
+				8B72ACC6D2BC113FE12BED34 /* InventoryView.swift in Sources */,
+				991473EB5BC80DF21E0FA782 /* InventoryViewModel.swift in Sources */,
+				3F33AB90F66ED679151C85D1 /* IssueSparePartUseCase.swift in Sources */,
+				631FEAAB4BF97BF43665DF0D /* LocalAuthRepository.swift in Sources */,
+				D8331647C08AF426A7D61D82 /* LocalEquipmentRepository.swift in Sources */,
+				D83E17B83978690C581B7F30 /* LocalSparePartRepository.swift in Sources */,
+				08D089D160C030CB337B8225 /* LocalWorkOrderRepository.swift in Sources */,
+				951E3319BE9E58EFC1996590 /* LoginView.swift in Sources */,
+				DA77FF13219EAF3179D1E910 /* LoginViewModel.swift in Sources */,
+				CF4FDE08ECB54AE289373717 /* MechanicViewModel.swift in Sources */,
+				6FE3EA43B44731EB15B8DF1D /* MechanicWorkOrdersView.swift in Sources */,
+				E5E433C213FE5755473FAA4C /* OpenWorkOrderUseCase.swift in Sources */,
+				8B420E3A93697C418F0FA3A8 /* ProfileView.swift in Sources */,
+				D5D134D8C60F162F69783768 /* ProfileViewModel.swift in Sources */,
+				6A2B035336C18AB5A0AAD7C9 /* RequestSparePartUseCase.swift in Sources */,
+				65502C0A76816757C0EC410E /* SeedData.swift in Sources */,
+				8D74136E2D0CBEAF8C5DC3BC /* SparePart.swift in Sources */,
+				60D6B23FC22C59370F11EDB1 /* SparePartEntity.swift in Sources */,
+				57CC7EB2B040D5E15579DC7A /* SparePartMapper.swift in Sources */,
+				24058EC97C10FCA5E8D703C8 /* SparePartRepositoryProtocol.swift in Sources */,
+				7BC86A98D06207327E746AE5 /* SparePartRequestView.swift in Sources */,
+				F4BBEDF149AEFD481B2AFBA0 /* SparePartStatus.swift in Sources */,
+				550C787D651B6CAC3968BFFB /* Timesheet.swift in Sources */,
+				103CDA78423F1F44DE9C7F3A /* UserRole.swift in Sources */,
+				48DF67634CE15C9A419C7F36 /* WarehouseRequestsView.swift in Sources */,
+				C348B0B624772CDF4960514C /* WarehouseViewModel.swift in Sources */,
+				5CBAB27DE9FC381E41C7B596 /* WorkOrder.swift in Sources */,
+				15775E2637709FF32546E314 /* WorkOrderDetailView.swift in Sources */,
+				1D412275D7DBA9AC46343FF6 /* WorkOrderEntity.swift in Sources */,
+				24ABB12BE8D096AE3E824A27 /* WorkOrderMapper.swift in Sources */,
+				1FE24EF619F8FC1A1DCDB181 /* WorkOrderRepositoryProtocol.swift in Sources */,
+				386391D89237AAE6F2C5F287 /* WorkOrderStatus.swift in Sources */,
+				60C85860FD63E5A31022FDE9 /* WorkOrdersView.swift in Sources */,
+				46CEDDDA6938C468C23B8FC8 /* WorkOrdersViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B9446C8405814F9470FC8E31 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C288548BF816F89D9C2DFA60 /* DowntimeSupervisorIOS */;
+			targetProxy = 425A1E769D626A1291F5C2E5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5441938A2B9FC54307003C9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		5C6953AC4BC35B8F142FF4E0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.downtimesupervisor.tests;
+				PRODUCT_NAME = DowntimeSupervisorIOSTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DowntimeSupervisorIOS.app/DowntimeSupervisorIOS";
+			};
+			name = Debug;
+		};
+		872E35DECCD9225A64378624 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A378682AD94E1E4E46C45A59 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = DowntimeSupervisorIOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.downtimesupervisor.app;
+				PRODUCT_NAME = DowntimeSupervisorIOS;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C6A67A464D0D35E204471F7A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.downtimesupervisor.tests;
+				PRODUCT_NAME = DowntimeSupervisorIOSTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DowntimeSupervisorIOS.app/DowntimeSupervisorIOS";
+			};
+			name = Release;
+		};
+		D9D7004FB91A9ED93D96674E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = DowntimeSupervisorIOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.downtimesupervisor.app;
+				PRODUCT_NAME = DowntimeSupervisorIOS;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		891D375224AD8513B239A090 /* Build configuration list for PBXNativeTarget "DowntimeSupervisorIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9D7004FB91A9ED93D96674E /* Debug */,
+				A378682AD94E1E4E46C45A59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AB140053585D40327AAD95AA /* Build configuration list for PBXProject "DowntimeSupervisorIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5441938A2B9FC54307003C9E /* Debug */,
+				872E35DECCD9225A64378624 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D00D881A0062755719550F0C /* Build configuration list for PBXNativeTarget "DowntimeSupervisorIOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C6953AC4BC35B8F142FF4E0 /* Debug */,
+				C6A67A464D0D35E204471F7A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 97D0F43E540DE08AC5C7E511 /* Project object */;
+}
